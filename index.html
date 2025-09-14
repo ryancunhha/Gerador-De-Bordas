@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Borda CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Gerador de Bordas em
+                <div>
+                    <select name="" id="unidades">
+                        <option value="px" selected>px</option>
+                        <option value="%">%</option>
+                        <option value="rem">rem</option>
+                        <option value="vh">vh</option>
+                        <option value="vw">vw</option>
+                    </select>
+                </div>
+            </h1>
+
+            <div class="configuracao">
+                <div>
+                    <label for="altura">Altura:</label>
+                    <input id="altura" type="number" placeholder="Altura" value="100">
+                </div>
+                <div>
+                    <label for="largura">Largura:</label>
+                    <input id="largura" type="number" placeholder="Largura" value="100">
+                </div>
+                <div>
+                    <label for="borda">Tamanho da Borda:</label>
+                    <input id="borda" type="number" placeholder="Tamanho da Borda" value="10">
+                </div>
+                <div>
+                    <label for="cor">Cor das Bordas:</label>
+                    <input type="color" id="cor">
+                </div>
+                <div>
+                    <label for="corbackground">Cor de fundo:</label>
+                    <input type="color" id="corbackground">
+                </div>
+                <div>
+                    <label for="Arredodamento">Arredodamento:</label>
+                    <div id="Arredodamento">
+                        <input id="BSE" type="text" placeholder="Borda-Superiro-Esqueda" value="0">
+                        <input id="BIE" type="text" placeholder="Borda-Inferior-Esquerda" value="0">
+                        <input id="BSD" type="text" placeholder="Borda-Superior-Direta" value="0">
+                        <input id="BID" type="text" placeholder="Borda-inferior-Direita" value="0">
+                    </div>
+                </div>
+                <button onclick="visualizar()">Visualização</button>
+                <button onclick="gerar()">Aleatório</button>
+            </div>
+            <div class="copiar"></div>
+        </header>
+
+        <div class="resultado"></div>
+
+    </main>
+</body>
+
+</html>
